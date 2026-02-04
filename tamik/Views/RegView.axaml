@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="tamik.Views.RegView"
+             xmlns:sm="using:tamik.ViewModels"
+             x:DataType="sm:RegViewModel">
+    <Design.DataContext>
+        <sm:RegViewModel />
+    </Design.DataContext>
+    <Grid RowDefinitions="* auto *" ColumnDefinitions="* auto *" >
+		<Button Margin="20 30 290 120" Command="{Binding RegsCommand}" Content="Login" Grid.Column="0" Grid.Row="0"/>
+        <StackPanel Grid.Column="1" Grid.Row="1">
+			<TextBlock HorizontalAlignment="Center" Text="Well Cum" FontSize="40" FontWeight="Bold"/>
+            <StackPanel Margin="0 10 0 0">
+				<StackPanel Orientation="Horizontal">
+                    <TextBox HorizontalAlignment="Left" Width="200" Watermark="Register:" PasswordChar="{Binding Pass}" Text="{Binding Log1}"/>
+                    <Viewbox Width="60" Height="40">
+                        <CheckBox Margin="3 0 0 0" FontSize="100" IsChecked="{Binding IsCheck}"/>
+                    </Viewbox>
+				</StackPanel >
+                <Button Width="260" Content="Register" Command="{Binding EnterCommand}" Margin="0 10 0 0"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>
