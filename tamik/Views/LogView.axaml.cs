@@ -11,7 +11,5 @@ public partial class LogView : UserControl
         InitializeComponent();
     }
 
-    private void CheckBox_IsCheckedChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
-    {
-    }
+    
 }

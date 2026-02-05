@@ -4,11 +4,17 @@ namespace tamik.ViewModels
 {
     public partial class MainWindowViewModel : ViewModelBase
     {
+
+        private HomeViewModel _homeVm;
+        public HomeViewModel HomeVm => _homeVm ??= new HomeViewModel(this);
+
         [ObservableProperty]
         private ViewModelBase curPage;
         public MainWindowViewModel()
         {
             CurPage = new LogViewModel(this);
+
+
         }
 
         public void ToHome()
@@ -23,6 +29,10 @@ namespace tamik.ViewModels
         public void ToReg()
         {
             CurPage = new RegViewModel(this);
+        }
+        public void ToShop()
+        {
+            CurPage = new ShopViewModel(this, HomeVm);
         }
     }
 }

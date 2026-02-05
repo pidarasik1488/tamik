@@ -12,15 +12,17 @@
         <sm:HomeViewModel />
     </Design.DataContext>
 
-    <Grid ShowGridLines="False" RowDefinitions="* .3* * * *" >
+    <Grid ShowGridLines="False" RowDefinitions="* * 1.8* * *" >
 		<Grid Grid.Row="0" ColumnDefinitions="* * *">
-			<Button Content="Back" Grid.Column="0" Command="{Binding HomeeCommand}"  FontSize="30" Margin="16 16 200 16"/>
-            <TextBlock Text="Menu" Grid.Column="1" FontSize="46" HorizontalAlignment="Center" VerticalAlignment="Center"/>	
-        </Grid>
-        <StackPanel  Grid.Row="2" Orientation="Horizontal">
-            <Button Content="PornHub" Margin="16" FontSize="30"/>
 			
-        </StackPanel>
+			<Button Content="Shop" Grid.Column="2" Command="{Binding HomeeCommand}"  FontSize="30" Margin="200 16 16 16"/>
+            <TextBlock Text="Clicker" Grid.Column="1" FontSize="46" HorizontalAlignment="Center" VerticalAlignment="Center"/>	
+        </Grid>
+        <TextBlock Grid.Row="2" Text="{Binding Cls}" FontSize="80" FontWeight="Bold" VerticalAlignment="Top" HorizontalAlignment="Center"/>
+        <Grid Grid.Row="3" ColumnDefinitions="* * *">
+            <Button Content="Click" Command="{Binding ClikCommand}" Grid.Column="1" Margin="16" Width="250" Height="140" FontSize="70"/>
+			
+        </Grid>
         
     </Grid>
 
