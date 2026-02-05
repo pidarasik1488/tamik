@@ -1,5 +1,6 @@
 using System.Linq;
 using Avalonia;
+using AvaloniaWebView;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Data.Core;
 using Avalonia.Data.Core.Plugins;

@@ -2,6 +2,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:web="clr-namespace:WebView.Avalonia;assembly=WebView.Avalonia"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
              x:Class="tamik.Views.HomeView"
              xmlns:sm="using:tamik.ViewModels"
@@ -11,11 +12,15 @@
         <sm:HomeViewModel />
     </Design.DataContext>
 
-    <Grid ShowGridLines="False" RowDefinitions="* * * * *" >
+    <Grid ShowGridLines="False" RowDefinitions="* .3* * * *" >
 		<Grid Grid.Row="0" ColumnDefinitions="* * *">
 			<Button Content="Back" Grid.Column="0" Command="{Binding HomeeCommand}"  FontSize="30" Margin="16 16 200 16"/>
             <TextBlock Text="Menu" Grid.Column="1" FontSize="46" HorizontalAlignment="Center" VerticalAlignment="Center"/>	
         </Grid>
+        <StackPanel  Grid.Row="2" Orientation="Horizontal">
+            <Button Content="PornHub" Margin="16" FontSize="30"/>
+			
+        </StackPanel>
         
     </Grid>
 

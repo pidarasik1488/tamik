@@ -25,5 +25,7 @@
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.1" />
     <PackageReference Include="FireSharp" Version="2.0.4" />
     <PackageReference Include="SukiUI" Version="6.0.3" />
+    <PackageReference Include="WebView.Avalonia" Version="11.0.0.1" />
+    <PackageReference Include="WebView.Avalonia.Windows" Version="11.0.0.1" />
   </ItemGroup>
 </Project>
