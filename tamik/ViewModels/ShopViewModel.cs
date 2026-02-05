@@ -11,18 +11,40 @@ namespace tamik.ViewModels
         
         private MainWindowViewModel mainVm;
         private HomeViewModel hm;
-        [ObservableProperty] private int price2x;
-        [ObservableProperty] private string x2price;
-
+        public int one = int.Parse(System.IO.File.ReadAllText("one.txt"));
+        [ObservableProperty] private int price2x = int.Parse(System.IO.File.ReadAllText("price2x.txt"));
+        [ObservableProperty] private string x2price = $"2x - {System.IO.File.ReadAllText("price2x.txt")}";
+        [ObservableProperty] private string onep = "click + 1 - 500";
 
         public ShopViewModel(MainWindowViewModel mvm, HomeViewModel homeVm)
         {
             mainVm = mvm;
             hm = homeVm;
-            Price2x = int.Parse(System.IO.File.ReadAllText("price2x.txt"));
             
+            if (one >= 1)
+            {
+                Onep = "Buyed!";
+            }
         }
-        
+
+        [RelayCommand]
+        private void Onebuy()
+        {
+            if (one == 1)
+            {
+                return;
+            }
+            else if (hm.Cls >= 500)
+            {
+                hm.Cls -= 500;
+                hm.Cy += 1;
+                one = 1;
+                System.IO.File.WriteAllText("qwerty1.txt", hm.Cls.ToString());
+                System.IO.File.WriteAllText("qwerty2.txt", hm.Cy.ToString());
+                System.IO.File.WriteAllText("one.txt", one.ToString());
+                Onep = "Buyed!";
+            }
+        }
         [RelayCommand]
         private void Back()
         {

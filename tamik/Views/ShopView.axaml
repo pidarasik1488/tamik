@@ -19,7 +19,8 @@
         <suki:GlassCard Grid.Row="1">
 			<Grid RowDefinitions="* * *">
 				<StackPanel Grid.Row="0" Orientation="Horizontal">
-					<Button Content="{Binding X2price}" Command="{Binding X2BuyCommand}" FontSize="30" Margin="13"/>
+					<Button Content="{Binding X2price}" Command="{Binding X2BuyCommand}" FontSize="30" Margin="23 17"/>
+					<Button Content="{Binding Onep}" Command="{Binding OnebuyCommand}" FontSize="30" Margin="23 17"/>
                 </StackPanel>
             </Grid>
         </suki:GlassCard>

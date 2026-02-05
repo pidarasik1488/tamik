@@ -34,6 +34,15 @@ namespace tamik.Views
             {
                 System.IO.File.WriteAllText("price2x.txt", "1500");
             }
+            try
+            {
+                int ttt;
+                ttt = Convert.ToInt32(System.IO.File.ReadAllText("one.txt"));
+            }
+            catch 
+            {
+                System.IO.File.WriteAllText("one.txt", "0");
+            }
         }
         
         public MainWindow()
