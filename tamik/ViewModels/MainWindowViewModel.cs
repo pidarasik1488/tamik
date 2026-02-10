@@ -34,5 +34,9 @@ namespace tamik.ViewModels
         {
             CurPage = new ShopViewModel(this, HomeVm);
         }
+        public void ToCasic()
+        {
+            CurPage = new CasicViewModel(this, HomeVm);
+        }
     }
 }

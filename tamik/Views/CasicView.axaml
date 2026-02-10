@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:suki="https://github.com/kikipoulet/SukiUI"
+             mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="650"
+             x:Class="tamik.Views.CasicView"
+             xmlns:sm="using:tamik.ViewModels"
+             x:DataType="sm:CasicViewModel">
+
+    
+
+    <Grid RowDefinitions=".2* *" >
+        <Border IsVisible="{Binding Visible}" CornerRadius="60" Grid.Row="1" Classes="Primary" Opacity="10" Background="Gray" ZIndex="1" HorizontalAlignment="Center" VerticalAlignment="Center" Width="800" Height="400"> 
+			<Grid  RowDefinitions="* auto *" ColumnDefinitions="* auto *">
+                <TextBlock Grid.Column="1" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="100" Text="{Binding Wl}"/>
+				<Button Command="{Binding CloseCommand}" Width="160" Height="60" Content="Back" FontSize="30" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="20 20 0 0"/>
+            </Grid>
+        </Border>
+		<Grid ColumnDefinitions="* * *" Grid.Row="0">
+			<Button Content="Back" Command="{Binding BackCommand}" Grid.Column="0" HorizontalAlignment="Left"  FontSize="30" Margin="10 10 10 10"/>
+            <TextBlock Text="Casic" FontSize="46" HorizontalAlignment="Center" Grid.Column="1" VerticalAlignment="Center"/>
+        </Grid>
+        <suki:GlassCard Grid.Row="1">
+			<Grid RowDefinitions="* * * *" ColumnDefinitions="* * * * *" >
+
+			    <TextBlock Text="{Binding X1}" Grid.Column="1" Grid.Row="0" FontSize="100" VerticalAlignment="Bottom" HorizontalAlignment="Right"/>
+			    <TextBlock Text="{Binding X2}" Grid.Column="2" Grid.Row="0" FontSize="100" VerticalAlignment="Bottom" HorizontalAlignment="Center"/>
+			    <TextBlock Text="{Binding X3}" Grid.Column="3" Grid.Row="0" FontSize="100" VerticalAlignment="Bottom" HorizontalAlignment="Left"/>
+                
+                <StackPanel Grid.Column="2" Grid.Row="2">
+					<TextBox Width="280" Height="44" Text="{Binding Mon}" Watermark="Your money:"/>
+                    <Button Margin="0 30 0 0" Content="Spin" Command="{Binding CpinCommand}"  VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="50" Width="200"/>
+                </StackPanel>
+            </Grid>
+			
+        </suki:GlassCard>
+    </Grid>
+</UserControl>

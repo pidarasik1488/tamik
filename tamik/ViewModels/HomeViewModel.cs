@@ -29,6 +29,11 @@ namespace tamik.ViewModels
             mainVm.ToShop();
         }
         [RelayCommand]
+        private void Cass()
+        {
+            mainVm.ToCasic();
+        }
+        [RelayCommand]
         private void Clik()
         {
             Cls += Cy;
